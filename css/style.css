@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0; 
+    box-sizing: 0;
+}
+
+html,
+body{
+    height: 100%;
+    min-height: 100%;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    font-family: "Montserrat", sans-serif;
+
+}
+
+main{
+    flex-grow: 1;
+
+}
+
+.container{
+    margin: 0 auto; /* сделать контеинер по середине */
+    max-width: 1100px;
+}
+
+/* ..................... section delivery..................... */
+
+.delivery{
+    background-color: #212121;
+    color: #fff;
+    text-align: center;
+}
+
+.delivery, .container{
+    padding-top: 80px;
+    padding-bottom: 59px;
+}
+
+.delivery__text{
+    font-size: 30px;
+    text-transform: uppercase;
+    margin-bottom: 23px; 
+}
+
+.delivery__title span{
+    font-size: 21px;
+}
+
+/* ..................... section man-woman..................... */
+
+.men-woman, .container{
+    display: flex;
+    flex-direction: row;
+}
+
+.woman
